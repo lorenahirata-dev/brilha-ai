@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrilhaAI - Seu Parceiro de Eventos e Cultura</title>
+    <!-- Open Graph / Slack Unfurl Metadata -->
+    <meta property="og:title" content="🚀 BrilhaAI - Consultor Virtual de Eventos e Cultura">
+    <meta property="og:description" content="Organize eventos de baixa complexidade com agilidade, cálculo de A&B, fornecedores homologados e compliance sem sustos direto no Slack.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 25px -5px rgba(109, 40, 217, 0.1), 0 10px 10px -5px rgba(109, 40, 217, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-purple-200 selection:text-purple-900">
+
+    <!-- Container Principal -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+
+        <!-- CARD PRINCIPAL (HERO) -->
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-purple-700 via-indigo-700 to-violet-800 text-white p-8 sm:p-12 shadow-xl mb-10">
+            <!-- Elementos Decorativos de Fundo -->
+            <div class="absolute top-0 right-0 -mt-16 -mr-16 w-64 h-64 rounded-full bg-white opacity-10 blur-2xl"></div>
+            <div class="absolute bottom-0 left-0 -mb-16 -ml-16 w-64 h-64 rounded-full bg-purple-400 opacity-20 blur-2xl"></div>
+
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md text-purple-100 text-xs sm:text-sm font-semibold tracking-wide uppercase mb-6 border border-white/20">
+                        <span>✨ Lançamento Oficial • Agent Challenge</span>
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+                        Chegou o <span class="text-amber-300">BrilhaAI</span>: seu novo parceiro de Eventos e Cultura! 🚀
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-purple-100 leading-relaxed mb-6">
+                        A gente sabe que organizar um encontro interno — mesmo os menores — dá aquele frio na barriga e gera dúvidas sobre quantidades, fornecedores, regras dos escritórios e prazos financeiros.
+                    </p>
+
+                    <div class="inline-block bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-4 sm:p-5">
+                        <p class="text-sm sm:text-base text-white font-medium">
+                            Conectado ao nosso jeito de fazer acontecer e ao valor <strong class="text-amber-300">Focamos no que realmente importa</strong>, ele chegou no Slack como nosso <strong>Consultor Virtual de Eventos e Cultura</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Atalho Rápido para o Slack no Topo -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 lg:w-80 shrink-0 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2 text-amber-300 font-bold text-sm uppercase tracking-wider mb-2">
+                            <i data-lucide="hash" class="w-4 h-4"></i>
+                            <span>Acesso Rápido Slack</span>
+                        </div>
+                        <p class="text-sm text-purple-100 mb-5">
+                            Já está planejando um encontro? Abra o Slack agora e chame o agente:
+                        </p>
+                    </div>
+                    <div class="space-y-2.5">
+                        <a href="slack://open" onclick="handleSlackOpen(event)" class="w-full bg-white text-purple-900 hover:bg-amber-300 hover:text-slate-900 font-bold text-sm py-3 px-4 rounded-xl transition-all flex items-center justify-center gap-2 shadow-md">
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                            <span>Abrir App do Slack</span>
+                        </a>
+                        <button onclick="copyMention('hero-copy-text')" class="w-full bg-purple-950/50 hover:bg-purple-950/80 text-white border border-white/20 font-semibold text-xs py-2.5 px-4 rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer">
+                            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                            <span id="hero-copy-text">Copiar @Consultor BrilhaAI</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TÍTULO DA SEÇÃO DE FUNCIONALIDADES -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 px-1">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">💡 Como ele facilita seu dia a dia</h2>
+                <p class="text-slate-600 mt-1 text-sm sm:text-base">Tudo o que você precisa para tirar seu encontro do papel sem dor de cabeça.</p>
+            </div>
+        </div>
+
+        <!-- GRID DE CARDS DE FUNCIONALIDADES -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+
+            <!-- Card 1: Eventos de Baixa Complexidade -->
+            <div class="card-hover bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-pink-100 text-pink-600 flex items-center justify-center text-2xl mb-5">
+                        🎈
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Eventos de Baixa Complexidade</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Apoia encontros internos (<strong class="text-slate-800">até 80 pessoas</strong> e <strong class="text-slate-800">2 fornecedores de A&B</strong>) em todas as nossas unidades.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-pink-600 uppercase tracking-wider">
+                    <span>Todas as unidades LWSA</span>
+                    <button onclick="copyPrompt('Oi @Consultor BrilhaAI! Quero organizar um evento de baixa complexidade. Pode me ajudar?')" class="text-slate-400 hover:text-pink-600 flex items-center gap-1 normal-case font-medium cursor-pointer" title="Copiar mensagem pronta para o Slack">
+                        <i data-lucide="message-square-plus" class="w-3.5 h-3.5"></i>
+                        <span>Iniciar no Slack</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2: Cultura na Veia -->
+            <div class="card-hover bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center text-2xl mb-5">
+                        💜
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Cultura na Veia</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Conecta o objetivo do encontro aos valores e rituais da LWSA, sugerindo <strong class="text-slate-800">momentos-âncora</strong>, inclusão e segurança psicológica.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-purple-600 uppercase tracking-wider">
+                    Conexão & Rituais
+                </div>
+            </div>
+
+            <!-- Card 3: Orçamento & Calculadora A&B -->
+            <div class="card-hover bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl mb-5">
+                        🧮
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Orçamento & Calculadora</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Valida o budget médio da sua região e calcula a quantidade exata de comidas e bebidas (incluindo <strong class="text-slate-800">restrições alimentares</strong> e opções sem álcool).
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-amber-600 uppercase tracking-wider">
+                    Sem faltar e sem sobrar
+                </div>
+            </div>
+
+            <!-- Card 4: Fornecedores Homologados -->
+            <div class="card-hover bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-2xl mb-5">
+                        🤝
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Fornecedores Homologados</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Entrega os contatos locais já aprovados na sua região para você solicitar propostas comerciais com agilidade e sem dor de cabeça.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-blue-600 uppercase tracking-wider">
+                    Cotações Ágeis
+                </div>
+            </div>
+
+            <!-- Card 5: Compliance sem Sustos -->
+            <div class="card-hover bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl mb-5">
+                        💸
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Compliance sem Sustos</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Orienta o passo a passo de PR/PO <em>(nosso time segue apoiando quem não acessa o Ariba)</em> e calcula a data exata de pagamento da NF nas janelas dos <strong class="text-slate-800">dias 10 e 25</strong>.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-emerald-600 uppercase tracking-wider">
+                    Prazos & Fluxos Claros
+                </div>
+            </div>
+
+            <!-- Card 6: Checklist & Follow-up -->
+            <div class="card-hover bg-white rounded-3xl p-7 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-2xl mb-5">
+                        📋
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Checklist & Follow-up</h3>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Envia um guia operacional completo sob medida para o seu escritório e, após o evento, te chama no Slack para colher seu feedback.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-100 flex items-center text-xs font-semibold text-indigo-600 uppercase tracking-wider">
+                    Pré, Durante e Pós-Evento
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SEÇÃO INFERIOR: 2 CARDS LADO A LADO (COMO USAR + TIME DE EVENTOS) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-10">
+
+            <!-- Card CTA: Bora testar agora? (7 colunas) -->
+            <div class="lg:col-span-7 bg-slate-900 text-white rounded-3xl p-8 sm:p-9 shadow-lg flex flex-col justify-between relative overflow-hidden">
+                <div class="absolute right-0 bottom-0 opacity-10 pointer-events-none">
+                    <svg class="w-48 h-48 text-purple-400" fill="currentColor" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+                </div>
+
+                <div class="relative z-10">
+                    <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-4">
+                        💬 Disponível agora no Slack
+                    </span>
+                    <h3 class="text-2xl sm:text-3xl font-bold mb-3">Bora testar na prática?</h3>
+                    <p class="text-slate-300 text-base leading-relaxed mb-6">
+                        É super simples: abra o Slack, mande um <strong class="text-white">"Oi"</strong> para o agente abaixo e conte qual evento você está planejando!
+                    </p>
+                </div>
+
+                <div class="relative z-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+                    <div class="flex-1 bg-slate-800 border border-slate-700 rounded-2xl px-4 py-3.5 flex items-center justify-between">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <code id="mention-text" class="text-purple-300 font-semibold text-sm sm:text-base">@Consultor BrilhaAI</code>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="copyMention('copy-btn-text')" class="text-xs font-semibold bg-slate-700 hover:bg-slate-600 text-white px-3 py-2 rounded-xl transition-colors flex items-center gap-1.5 cursor-pointer">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span id="copy-btn-text">Copiar @</span>
+                            </button>
+                            <a href="slack://open" onclick="handleSlackOpen(event)" class="text-xs font-semibold bg-purple-600 hover:bg-purple-500 text-white px-3.5 py-2 rounded-xl transition-colors flex items-center gap-1.5">
+                                <span>Ir pro Slack</span>
+                                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Futuro: Time de Eventos 2027 (5 colunas) -->
+            <div class="lg:col-span-5 bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200/80 rounded-3xl p-8 sm:p-9 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-amber-200/70 text-amber-800 flex items-center justify-center text-2xl mb-4">
+                        🎯
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mb-3">E o time de Eventos?</h3>
+                    <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                        Enquanto o BrilhaAI cuida de facilitar o seu dia a dia, seguimos <strong>100% focados em ações de média e alta complexidade</strong> — preparando uma programação mensal incrível de eventos cross para <strong class="text-amber-900 bg-amber-200/60 px-2 py-0.5 rounded-md">2027</strong>.
+                    </p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-amber-200/60">
+                    <p class="text-sm font-semibold text-amber-900">✨ Podem esperar que vem muita novidade por aí!</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RODAPÉ / MENSAGEM DE ENCERRAMENTO -->
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 text-center shadow-sm">
+            <p class="text-slate-700 text-base sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed">
+                Muito obrigado a todos que apoiaram essa jornada até aqui. Vamos juntos colocar o melhor de nós em prática e transformar cada encontro em uma verdadeira alavanca de conexão e cultura! 🙌✨
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Notificação Toast (Feedback de Cópia) -->
+    <div id="toast" class="fixed bottom-5 right-5 bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-xl text-sm font-medium transform translate-y-24 opacity-0 transition-all duration-300 flex items-center gap-2.5 z-50 border border-slate-700">
+        <span class="text-emerald-400 font-bold">✓</span>
+        <span id="toast-message">Copiado! Agora é só colar no Slack.</span>
+    </div>
+
+    <script>
+        // Inicializa ícones Lucide
+        lucide.createIcons();
+
+        // Copia texto usando execCommand (compatível com iframes)
+        function copyToClipboard(text, message) {
+            const tempInput = document.createElement("textarea");
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            
+            try {
+                document.execCommand("copy");
+                showToast(message || "Copiado! Agora é só colar no Slack.");
+            } catch (err) {
+                console.error("Erro ao copiar texto:", err);
+            }
+            
+            document.body.removeChild(tempInput);
+        }
+
+        // Copia o @ do agente
+        function copyMention(btnTextId) {
+            copyToClipboard("@Consultor BrilhaAI", "Menção @Consultor BrilhaAI copiada!");
+            
+            if (btnTextId) {
+                const btnText = document.getElementById(btnTextId);
+                const originalText = btnText.innerText;
+                btnText.innerText = "Copiado!";
+                setTimeout(() => {
+                    btnText.innerText = originalText;
+                }, 2500);
+            }
+        }
+
+        // Copia uma mensagem inicial pronta para colar no Slack
+        function copyPrompt(promptText) {
+            copyToClipboard(promptText, "Mensagem pronta copiada! Cole na conversa com o @Consultor BrilhaAI.");
+        }
+
+        // Tenta abrir o app do Slack e já copia o @ para facilitar
+        function handleSlackOpen(event) {
+            copyToClipboard("@Consultor BrilhaAI", "Abrindo Slack... O @Consultor BrilhaAI já está na sua área de transferência!");
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById("toast");
+            const toastMsg = document.getElementById("toast-message");
+            
+            toastMsg.innerText = message;
+            toast.classList.remove("translate-y-24", "opacity-0");
+            
+            setTimeout(() => {
+                toast.classList.add("translate-y-24", "opacity-0");
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
